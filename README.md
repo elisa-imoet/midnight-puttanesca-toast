@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-tidy-panda-57-1115-midnight-pantry-rescue-recipe-a83a78e9/elisa-imoet/midnight-puttanesca-toast/rank.svg)](https://make.fun/bounty/u-tidy-panda-57-1115-midnight-pantry-rescue-recipe-a83a78e9/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-tidy-panda-57-1115-midnight-pantry-rescue-recipe-a83a78e9)
 [![reward](https://make.fun/badge/u-tidy-panda-57-1115-midnight-pantry-rescue-recipe-a83a78e9/elisa-imoet/midnight-puttanesca-toast/reward.svg)](https://make.fun/bounty/u-tidy-panda-57-1115-midnight-pantry-rescue-recipe-a83a78e9?utm_source=github&utm_medium=readme&utm_campaign=u-tidy-panda-57-1115-midnight-pantry-rescue-recipe-a83a78e9)
 
-Smoky chickpea puttanesca toast: a 15-minute midnight rescue card from cans and bread, with exact ratios, timed steps and a crunch pro tip.
+Crispy Rice, Jammy Egg, Chili Soy: a fresh 12-minute midnight rescue card (replacing the chickpea puttanesca toast) built from cold leftover rice, one egg and pantry sauces, with exact grams, timed steps and a cold-rice pro tip.
 
 ## Run it
 
